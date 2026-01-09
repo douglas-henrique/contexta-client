@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="contexta.jpg" alt="Contexta Client" width="600" />
+</div>
+
 # Contexta - AI-Powered Document Management Platform
 
 A professional Next.js frontend for Contexta, a multi-tenant RAG (Retrieval-Augmented Generation) SaaS platform with **NextAuth (Auth.js v5)** authentication.
